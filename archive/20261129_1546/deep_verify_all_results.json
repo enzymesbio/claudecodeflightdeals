@@ -1,0 +1,83 @@
+{
+  "verification_time": "2026-11-29T15:06:19.749393+08:00",
+  "budget": "$2000 family ($727/pp)",
+  "total_verified": 5,
+  "excluded_airlines": [
+    "ZIPAIR",
+    "Philippine Airlines",
+    "Malaysia Airlines",
+    "Cebu Pacific"
+  ],
+  "results": [
+    {
+      "origin": "Shanghai",
+      "city": "San Francisco",
+      "cabin": "Economy",
+      "explore_price": 662.0,
+      "dates": "Mar 22 - 30, 2027",
+      "route": "Shanghai → San Francisco",
+      "status": "NO_URL",
+      "booking_url": null,
+      "search_url": null,
+      "airline": null,
+      "price": null,
+      "has_booking_page": false
+    },
+    {
+      "origin": "Xiamen",
+      "city": "San Francisco",
+      "cabin": "Economy",
+      "explore_price": 662.0,
+      "dates": "Dec 24 - 31",
+      "route": "Xiamen → San Francisco",
+      "status": "BOOKABLE",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhqNARIKMjAyNi0xMi0yNCIgCgNYTU4SCjIwMjYtMTItMjQaA0NBTioCQ1oyBDM3NDIiHwoDQ0FOEgoyMDI2LTEyLTI0GgNXVUgqAkNaMgM2NTkiHwoDV1VIEgoyMDI2LTEyLTI0GgNTRk8qAkNaMgM2NTlqDQgDEgkvbS8wMTI2YzNyDAgCEggvbS8wZDZscBqNARIKMjAyNi0xMi0zMSIfCgNTRk8SCjIwMjYtMTItMzEaA1dVSCoCQ1oyAzY2MCIfCgNXVUgSCjIwMjctMDEtMDIaA0NBTioCQ1oyAzY2MCIgCgNDQU4SCjIwMjctMDEtMDIaA1hNTioCQ1oyBDM4NzlqDAgCEggvbS8wZDZscHINCAMSCS9tLzAxMjZjM0ABSAFwAYIBCwj___________8BmAEB&tfu=CnxDalJJVW5OWlNVTnBjVmxVZGtWQlREa3lSRUZDUnkwdExTMHRMUzB0Y0daaVozSXlNa0ZCUVVGQlIzTk1lblE0U2twbVpubEJFaEpEV2pZMk1IeERXalkyTUh4RFdqTTROemthQ3dqdGhBUVFBaG9EVlZORU9CeHc3WVFFEgYIACACKAEiAA&hl=en&gl=hk&curr=USD",
+      "search_url": "https://www.google.com/travel/flights?tfs=CBsQAhopEgoyMDI2LTEyLTI0ag0IAxIJL20vMDEyNmMzcgwIAhIIL20vMGQ2bHAaKRIKMjAyNi0xMi0zMWoMCAISCC9tLzBkNmxwcg0IAxIJL20vMDEyNmMz&hl=en&gl=hk&curr=USD",
+      "airline": "China Southern",
+      "price": 662,
+      "has_booking_page": true
+    },
+    {
+      "origin": "Chengdu",
+      "city": "San Francisco",
+      "cabin": "Economy",
+      "explore_price": 665.0,
+      "dates": "Apr 18 - 27, 2027",
+      "route": "Chengdu → San Francisco",
+      "status": "NO_URL",
+      "booking_url": null,
+      "search_url": null,
+      "airline": null,
+      "price": null,
+      "has_booking_page": false
+    },
+    {
+      "origin": "Chongqing",
+      "city": "San Francisco",
+      "cabin": "Economy",
+      "explore_price": 665.0,
+      "dates": "Mar 22 - 30, 2027",
+      "route": "Chongqing → San Francisco",
+      "status": "NO_URL",
+      "booking_url": null,
+      "search_url": null,
+      "airline": null,
+      "price": null,
+      "has_booking_page": false
+    },
+    {
+      "origin": "Qingdao",
+      "city": "San Francisco",
+      "cabin": "Economy",
+      "explore_price": 665.0,
+      "dates": "Apr 1 - 9, 2027",
+      "route": "Qingdao → San Francisco",
+      "status": "NO_URL",
+      "booking_url": null,
+      "search_url": null,
+      "airline": null,
+      "price": null,
+      "has_booking_page": false
+    }
+  ]
+}
