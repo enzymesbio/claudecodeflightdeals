@@ -1,0 +1,83 @@
+{
+  "scan_time": "2026-12-08T08:06:59.557896+08:00",
+  "budget_pp": 700,
+  "budget_family": 1925,
+  "total_fares": 5,
+  "scan_dates": [
+    "2027-03-07",
+    "2027-04-06",
+    "2027-05-06"
+  ],
+  "fares": [
+    {
+      "origin_city": "Hong Kong",
+      "origin_code": "HKG",
+      "destination": "Los Angeles",
+      "cabin": "Economy",
+      "cabin_num": 1,
+      "price_usd": 624,
+      "family_price": 1716,
+      "dates": "Dec 21 – 28",
+      "stops": 0,
+      "duration": "13 hr 5 min",
+      "scan_date": "2027-04-06",
+      "type": "oneway"
+    },
+    {
+      "origin_city": "Hong Kong",
+      "origin_code": "HKG",
+      "destination": "San Francisco",
+      "cabin": "Economy",
+      "cabin_num": 1,
+      "price_usd": 624,
+      "family_price": 1716,
+      "dates": "Jan 21 – 27, 2027",
+      "stops": 1,
+      "duration": "12 hr 25 min",
+      "scan_date": "2027-04-06",
+      "type": "oneway"
+    },
+    {
+      "origin_city": "Hong Kong",
+      "origin_code": "HKG",
+      "destination": "Seattle",
+      "cabin": "Economy",
+      "cabin_num": 1,
+      "price_usd": 629,
+      "family_price": 1730,
+      "dates": "Jan 21 – 27, 2027",
+      "stops": 1,
+      "duration": "16 hr 45 min",
+      "scan_date": "2027-04-06",
+      "type": "oneway"
+    },
+    {
+      "origin_city": "Hong Kong",
+      "origin_code": "HKG",
+      "destination": "Denver",
+      "cabin": "Economy",
+      "cabin_num": 1,
+      "price_usd": 629,
+      "family_price": 1730,
+      "dates": "Jan 14 – 20, 2027",
+      "stops": 1,
+      "duration": "17 hr 41 min",
+      "scan_date": "2027-04-06",
+      "type": "oneway"
+    },
+    {
+      "origin_city": "Xiamen",
+      "origin_code": "XMN",
+      "destination": "San Francisco",
+      "cabin": "Economy",
+      "cabin_num": 1,
+      "price_usd": 662,
+      "family_price": 1820,
+      "dates": "Mar 22 – 30, 2027",
+      "stops": 2,
+      "duration": "21 hr 10 min",
+      "scan_date": "2027-04-06",
+      "type": "oneway"
+    }
+  ]
+}
