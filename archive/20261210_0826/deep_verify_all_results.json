@@ -1,0 +1,55 @@
+{
+  "verification_time": "2026-12-10T08:01:44.504776+08:00",
+  "budget": "$2000 family ($727/pp)",
+  "total_verified": 3,
+  "excluded_airlines": [
+    "ZIPAIR",
+    "Philippine Airlines",
+    "Malaysia Airlines",
+    "Cebu Pacific"
+  ],
+  "results": [
+    {
+      "origin": "Xiamen",
+      "city": "San Francisco",
+      "cabin": "Economy",
+      "explore_price": 661.0,
+      "dates": "Mar 22 - 30, 2027",
+      "route": "Xiamen → San Francisco",
+      "status": "NO_URL",
+      "booking_url": null,
+      "search_url": null,
+      "airline": null,
+      "price": null,
+      "has_booking_page": false
+    },
+    {
+      "origin": "Ho Chi Minh City",
+      "city": "Los Angeles",
+      "cabin": "Economy",
+      "explore_price": 727.0,
+      "dates": "Mar 7 - 14, 2027",
+      "route": "Ho Chi Minh City → Los Angeles",
+      "status": "NO_URL",
+      "booking_url": null,
+      "search_url": null,
+      "airline": null,
+      "price": null,
+      "has_booking_page": false
+    },
+    {
+      "origin": "Ho Chi Minh City",
+      "city": "San Francisco",
+      "cabin": "Economy",
+      "explore_price": 727.0,
+      "dates": "Mar 22 - 30, 2027",
+      "route": "Ho Chi Minh City → San Francisco",
+      "status": "NO_URL",
+      "booking_url": null,
+      "search_url": null,
+      "airline": null,
+      "price": null,
+      "has_booking_page": false
+    }
+  ]
+}
