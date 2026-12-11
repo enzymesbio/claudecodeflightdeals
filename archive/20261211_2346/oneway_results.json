@@ -1,0 +1,41 @@
+{
+  "scan_time": "2026-12-11T23:21:40.390300+08:00",
+  "budget_pp": 700,
+  "budget_family": 1925,
+  "total_fares": 2,
+  "scan_dates": [
+    "2027-03-11",
+    "2027-04-10",
+    "2027-05-10"
+  ],
+  "fares": [
+    {
+      "origin_city": "Hong Kong",
+      "origin_code": "HKG",
+      "destination": "Los Angeles",
+      "cabin": "Economy",
+      "cabin_num": 1,
+      "price_usd": 624,
+      "family_price": 1716,
+      "dates": "Dec 21 – 28",
+      "stops": 0,
+      "duration": "13 hr 5 min",
+      "scan_date": "2027-03-11",
+      "type": "oneway"
+    },
+    {
+      "origin_city": "Xiamen",
+      "origin_code": "XMN",
+      "destination": "San Francisco",
+      "cabin": "Economy",
+      "cabin_num": 1,
+      "price_usd": 661,
+      "family_price": 1818,
+      "dates": "Mar 22 – 30, 2027",
+      "stops": 2,
+      "duration": "21 hr 10 min",
+      "scan_date": "2027-03-11",
+      "type": "oneway"
+    }
+  ]
+}

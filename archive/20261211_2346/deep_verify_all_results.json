@@ -1,0 +1,69 @@
+{
+  "verification_time": "2026-12-11T23:22:08.831962+08:00",
+  "budget": "$2000 family ($727/pp)",
+  "total_verified": 4,
+  "excluded_airlines": [
+    "ZIPAIR",
+    "Philippine Airlines",
+    "Malaysia Airlines",
+    "Cebu Pacific"
+  ],
+  "results": [
+    {
+      "origin": "Hong Kong",
+      "city": "Los Angeles",
+      "cabin": "Economy",
+      "explore_price": 624.0,
+      "dates": "Dec 21 - 28",
+      "route": "Hong Kong → Los Angeles",
+      "status": "BOOKABLE",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpKEgoyMDI2LTEyLTIxIh4KA0hLRxIKMjAyNi0xMi0yMRoDTEFYKgJETDICODhqDAgDEggvbS8wM2g2NHIOCAISCi9tLzAzMHFiM3QaShIKMjAyNi0xMi0yOCIeCgNMQVgSCjIwMjYtMTItMjgaA0hLRyoCREwyAjg3ag4IAhIKL20vMDMwcWIzdHIMCAMSCC9tLzAzaDY0QAFIAXABggELCP___________wGYAQE&tfu=CmxDalJJUkhkdGEzbFhZazQzVFUxQlJGRndUVkZDUnkwdExTMHRMUzB0TFhCbVltaHZNVUZCUVVGQlIzTmpSbEpSUzI5WU9HZEJFZ1JFVERnM0dnc0luZWNERUFJYUExVlRSRGdjY0ozbkF3PT0SBggAIAIoASIGCgExEgEw&hl=en&gl=hk&curr=USD",
+      "search_url": "https://www.google.com/travel/flights?tfs=CBsQAhoqEgoyMDI2LTEyLTIxagwIAxIIL20vMDNoNjRyDggCEgovbS8wMzBxYjN0GioSCjIwMjYtMTItMjhqDggCEgovbS8wMzBxYjN0cgwIAxIIL20vMDNoNjQ&hl=en&gl=hk&curr=USD",
+      "airline": "Delta",
+      "price": 624,
+      "has_booking_page": true
+    },
+    {
+      "origin": "Xiamen",
+      "city": "San Francisco",
+      "cabin": "Economy",
+      "explore_price": 661.0,
+      "dates": "Mar 22 - 30, 2027",
+      "route": "Xiamen → San Francisco",
+      "status": "NO_URL",
+      "booking_url": null,
+      "search_url": null,
+      "airline": null,
+      "price": null,
+      "has_booking_page": false
+    },
+    {
+      "origin": "Ho Chi Minh City",
+      "city": "Los Angeles",
+      "cabin": "Economy",
+      "explore_price": 723.0,
+      "dates": "Mar 7 - 14, 2027",
+      "route": "Ho Chi Minh City → Los Angeles",
+      "status": "NO_URL",
+      "booking_url": null,
+      "search_url": null,
+      "airline": null,
+      "price": null,
+      "has_booking_page": false
+    },
+    {
+      "origin": "Ho Chi Minh City",
+      "city": "San Francisco",
+      "cabin": "Economy",
+      "explore_price": 723.0,
+      "dates": "Mar 22 - 30, 2027",
+      "route": "Ho Chi Minh City → San Francisco",
+      "status": "NO_URL",
+      "booking_url": null,
+      "search_url": null,
+      "airline": null,
+      "price": null,
+      "has_booking_page": false
+    }
+  ]
+}
