@@ -1,0 +1,9 @@
+{
+  "scan_time": "2026-12-12T08:51:36.968051+08:00",
+  "slug": "20261212_0851",
+  "affordable_count": 0,
+  "bookable_count": 0,
+  "oneway_count": 18,
+  "trend_text": "Comparing 2026-12-12 vs 2026-12-11:\n  -4 routes disappeared (above budget or gone):\n    GONE Hong Kong → Los Angeles  was $624.0/pp\n    GONE Xiamen → San Francisco  was $661.0/pp\n    GONE Ho Chi Minh City → Los Angeles  was $723.0/pp\n    GONE Ho Chi Minh City → San Francisco  was $723.0/pp",
+  "trend_html": "<p style=\"color:#718096;font-size:12px;margin:0 0 8px\">vs 2026-12-11</p><div class=\"diff-section\"><h4>✕ Disappeared (4)</h4><table class=\"diff-table\"><thead><tr><th>Origin</th><th>Dest</th><th>Cabin</th><th>Price</th><th>Trend</th><th>Dates</th></tr></thead><tbody><tr class=\"gone-row\"><td>Hong Kong</td><td>Los Angeles</td><td>Economy</td><td><strong>$624.0</strong>/pp&nbsp;<span style=\"color:#718096\">($1716 fam)</span></td><td><span class=\"badge badge-rise\">GONE</span></td><td style=\"color:#718096;font-size:11px\">Dec 21 – 28</td></tr><tr class=\"gone-row\"><td>Xiamen</td><td>San Francisco</td><td>Economy</td><td><strong>$661.0</strong>/pp&nbsp;<span style=\"color:#718096\">($1818 fam)</span></td><td><span class=\"badge badge-rise\">GONE</span></td><td style=\"color:#718096;font-size:11px\">Mar 22 – 30, 2027</td></tr><tr class=\"gone-row\"><td>Ho Chi Minh City</td><td>Los Angeles</td><td>Economy</td><td><strong>$723.0</strong>/pp&nbsp;<span style=\"color:#718096\">($1988 fam)</span></td><td><span class=\"badge badge-rise\">GONE</span></td><td style=\"color:#718096;font-size:11px\">Mar 7 – 14, 2027</td></tr><tr class=\"gone-row\"><td>Ho Chi Minh City</td><td>San Francisco</td><td>Economy</td><td><strong>$723.0</strong>/pp&nbsp;<span style=\"color:#718096\">($1988 fam)</span></td><td><span class=\"badge badge-rise\">GONE</span></td><td style=\"color:#718096;font-size:11px\">Mar 22 – 30, 2027</td></tr></tbody></table></div>"
+}
