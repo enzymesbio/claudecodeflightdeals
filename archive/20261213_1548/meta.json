@@ -1,0 +1,9 @@
+{
+  "scan_time": "2026-12-13T15:48:50.170657+08:00",
+  "slug": "20261213_1548",
+  "affordable_count": 0,
+  "bookable_count": 0,
+  "oneway_count": 18,
+  "trend_text": "Comparing 2026-12-13 vs 2026-12-13:\n  -1 route disappeared (above budget or gone):\n    GONE Hong Kong → Los Angeles  was $624.0/pp",
+  "trend_html": "<p style=\"color:#718096;font-size:12px;margin:0 0 8px\">vs 2026-12-13</p><div class=\"diff-section\"><h4>✕ Disappeared (1)</h4><table class=\"diff-table\"><thead><tr><th>Origin</th><th>Dest</th><th>Cabin</th><th>Price</th><th>Trend</th><th>Dates</th></tr></thead><tbody><tr class=\"gone-row\"><td>Hong Kong</td><td>Los Angeles</td><td>Economy</td><td><strong>$624.0</strong>/pp&nbsp;<span style=\"color:#718096\">($1716 fam)</span></td><td><span class=\"badge badge-rise\">GONE</span></td><td style=\"color:#718096;font-size:11px\">Dec 21 – 28</td></tr></tbody></table></div>"
+}
