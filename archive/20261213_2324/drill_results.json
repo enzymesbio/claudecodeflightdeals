@@ -1,0 +1,86 @@
+{
+  "drill_time": "2026-12-13T23:24:00.691509+08:00",
+  "total_drilled": 1,
+  "duration_variants_tested": [
+    7,
+    10,
+    14,
+    21,
+    28
+  ],
+  "stopover_min_nights": 3,
+  "results": [
+    {
+      "origin": "Xiamen",
+      "dest": "San Francisco",
+      "depart": "2026-01-28",
+      "oneway_price": 671,
+      "airline": "",
+      "stops": 2,
+      "duration_results": {},
+      "valid_duration_min": null,
+      "valid_duration_max": null,
+      "open_jaw_price": null,
+      "open_jaw_url": null,
+      "open_jaw_hangzhou_price": null,
+      "open_jaw_hangzhou_url": null,
+      "stopover": {},
+      "stopover_return": null,
+      "feeder": {},
+      "actual_stopover_city": "Tokyo"
+    }
+  ],
+  "stopover_stays": [
+    {
+      "origin": "Tianjin",
+      "dest": "Seattle",
+      "hub": "Seoul",
+      "hub_iata": "ICN",
+      "base_pp": 2098.0,
+      "stopover_pp": 365,
+      "delta_pp": -1733.0,
+      "delta_pct": -82.6,
+      "family_total": 1004,
+      "out_nights": 2,
+      "back_nights": 2,
+      "depart": "2026-12-21",
+      "return_base": "2026-12-28",
+      "return_extended": "2027-01-01",
+      "url": "https://www.google.com/travel/flights?tfs=CBsQAxooEgoyMDI2LTEyLTIxagwIAxIIL20vMGRmNHlyDAgCEggvbS8waHNxZhooEgoyMDI2LTEyLTIzagwIAxIIL20vMGhzcWZyDAgCEggvbS8wZDlqchooEgoyMDI2LTEyLTMwagwIAxIIL20vMGQ5anJyDAgCEggvbS8waHNxZhooEgoyMDI3LTAxLTAxagwIAxIIL20vMGhzcWZyDAgCEggvbS8wZGY0eUACOANIAQ&hl=en&gl=hk&curr=USD"
+    },
+    {
+      "origin": "Tianjin",
+      "dest": "Seattle",
+      "hub": "Tokyo",
+      "hub_iata": "NRT",
+      "base_pp": 2098.0,
+      "stopover_pp": 365,
+      "delta_pp": -1733.0,
+      "delta_pct": -82.6,
+      "family_total": 1004,
+      "out_nights": 2,
+      "back_nights": 2,
+      "depart": "2026-12-21",
+      "return_base": "2026-12-28",
+      "return_extended": "2027-01-01",
+      "url": "https://www.google.com/travel/flights?tfs=CBsQAxooEgoyMDI2LTEyLTIxagwIAxIIL20vMGRmNHlyDAgCEggvbS8wN2RmaxooEgoyMDI2LTEyLTIzagwIAxIIL20vMDdkZmtyDAgCEggvbS8wZDlqchooEgoyMDI2LTEyLTMwagwIAxIIL20vMGQ5anJyDAgCEggvbS8wN2RmaxooEgoyMDI3LTAxLTAxagwIAxIIL20vMDdkZmtyDAgCEggvbS8wZGY0eUACOANIAQ&hl=en&gl=hk&curr=USD"
+    },
+    {
+      "origin": "Shanghai",
+      "dest": "Santa Fe",
+      "hub": "Seoul",
+      "hub_iata": "ICN",
+      "base_pp": 2243.0,
+      "stopover_pp": 848,
+      "delta_pp": -1395.0,
+      "delta_pct": -62.2,
+      "family_total": 2332,
+      "out_nights": 3,
+      "back_nights": 2,
+      "depart": "2026-12-17",
+      "return_base": "2026-12-23",
+      "return_extended": "2026-12-28",
+      "url": "https://www.google.com/travel/flights?tfs=CBsQAxooEgoyMDI2LTEyLTE3agwIAxIIL20vMDZ3amZyDAgCEggvbS8waHNxZhopEgoyMDI2LTEyLTIwagwIAxIIL20vMGhzcWZyDQgCEgkvbS8wOWM3dzAaKRIKMjAyNi0xMi0yNmoNCAMSCS9tLzA5Yzd3MHIMCAISCC9tLzBoc3FmGigSCjIwMjYtMTItMjhqDAgDEggvbS8waHNxZnIMCAISCC9tLzA2d2pmQAI4A0gB&hl=en&gl=hk&curr=USD"
+    }
+  ]
+}
