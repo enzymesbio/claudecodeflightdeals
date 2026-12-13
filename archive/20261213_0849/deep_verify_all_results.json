@@ -1,0 +1,27 @@
+{
+  "verification_time": "2026-12-13T08:08:35.909467+08:00",
+  "budget": "$2000 family ($727/pp)",
+  "total_verified": 1,
+  "excluded_airlines": [
+    "ZIPAIR",
+    "Philippine Airlines",
+    "Malaysia Airlines",
+    "Cebu Pacific"
+  ],
+  "results": [
+    {
+      "origin": "Hong Kong",
+      "city": "Los Angeles",
+      "cabin": "Economy",
+      "explore_price": 624.0,
+      "dates": "Dec 21 - 28",
+      "route": "Hong Kong → Los Angeles",
+      "status": "BOOKABLE",
+      "booking_url": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpKEgoyMDI2LTEyLTIxIh4KA0hLRxIKMjAyNi0xMi0yMRoDTEFYKgJETDICODhqDAgDEggvbS8wM2g2NHIOCAISCi9tLzAzMHFiM3QaShIKMjAyNi0xMi0yOCIeCgNMQVgSCjIwMjYtMTItMjgaA0hLRyoCREwyAjg3ag4IAhIKL20vMDMwcWIzdHIMCAMSCC9tLzAzaDY0QAFIAXABggELCP___________wGYAQE&tfu=CmxDalJJZGtocVlXeEJMVkZKUjBGQlNtdGhNbmRDUnkwdExTMHRMUzB0TFhCbWEzRXhOMEZCUVVGQlIzTmtOR1pqU0ROU1YyTkJFZ1JFVERnM0dnc0lwZWNERUFJYUExVlRSRGdjY0tYbkF3PT0SBggAIAIoASIDEgEw&hl=en&gl=hk&curr=USD",
+      "search_url": "https://www.google.com/travel/flights?tfs=CBsQAhoqEgoyMDI2LTEyLTIxagwIAxIIL20vMDNoNjRyDggCEgovbS8wMzBxYjN0GioSCjIwMjYtMTItMjhqDggCEgovbS8wMzBxYjN0cgwIAxIIL20vMDNoNjQ&hl=en&gl=hk&curr=USD",
+      "airline": "Delta",
+      "price": 624,
+      "has_booking_page": true
+    }
+  ]
+}
