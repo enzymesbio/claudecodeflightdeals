@@ -1,0 +1,83 @@
+{
+  "drill_time": "2026-12-15T14:57:23.787445+08:00",
+  "total_drilled": 0,
+  "duration_variants_tested": [
+    7,
+    10,
+    14,
+    21,
+    28
+  ],
+  "stopover_min_nights": 3,
+  "results": [],
+  "stopover_stays": [
+    {
+      "origin": "Hangzhou",
+      "dest": "Seattle",
+      "hub": "Seoul",
+      "hub_iata": "ICN",
+      "base_pp": 893.0,
+      "stopover_pp": 193,
+      "delta_pp": -700.0,
+      "delta_pct": -78.4,
+      "family_total": 531,
+      "out_nights": 2,
+      "back_nights": 2,
+      "depart": "2026-12-21",
+      "return_base": "2026-12-28",
+      "return_extended": "2027-01-01",
+      "url": "https://www.google.com/travel/flights?tfs=CBsQAxopEgoyMDI2LTEyLTIxag0IAxIJL20vMDE0dm00cgwIAhIIL20vMGhzcWYaKBIKMjAyNi0xMi0yM2oMCAMSCC9tLzBoc3FmcgwIAhIIL20vMGQ5anIaKBIKMjAyNi0xMi0zMGoMCAMSCC9tLzBkOWpycgwIAhIIL20vMGhzcWYaKRIKMjAyNy0wMS0wMWoMCAMSCC9tLzBoc3Fmcg0IAhIJL20vMDE0dm00QAI4A0gB&hl=en&gl=hk&curr=USD"
+    },
+    {
+      "origin": "Hangzhou",
+      "dest": "Seattle",
+      "hub": "Seoul",
+      "hub_iata": "ICN",
+      "base_pp": 893.0,
+      "stopover_pp": 193,
+      "delta_pp": -700.0,
+      "delta_pct": -78.4,
+      "family_total": 531,
+      "out_nights": 3,
+      "back_nights": 2,
+      "depart": "2026-12-21",
+      "return_base": "2026-12-28",
+      "return_extended": "2027-01-02",
+      "url": "https://www.google.com/travel/flights?tfs=CBsQAxopEgoyMDI2LTEyLTIxag0IAxIJL20vMDE0dm00cgwIAhIIL20vMGhzcWYaKBIKMjAyNi0xMi0yNGoMCAMSCC9tLzBoc3FmcgwIAhIIL20vMGQ5anIaKBIKMjAyNi0xMi0zMWoMCAMSCC9tLzBkOWpycgwIAhIIL20vMGhzcWYaKRIKMjAyNy0wMS0wMmoMCAMSCC9tLzBoc3Fmcg0IAhIJL20vMDE0dm00QAI4A0gB&hl=en&gl=hk&curr=USD"
+    },
+    {
+      "origin": "Guangzhou",
+      "dest": "Las Vegas",
+      "hub": "Tokyo",
+      "hub_iata": "NRT",
+      "base_pp": 970.0,
+      "stopover_pp": 269,
+      "delta_pp": -701.0,
+      "delta_pct": -72.3,
+      "family_total": 740,
+      "out_nights": 2,
+      "back_nights": 2,
+      "depart": "2026-12-24",
+      "return_base": "2026-12-30",
+      "return_extended": "2027-01-03",
+      "url": "https://www.google.com/travel/flights?tfs=CBsQAxooEgoyMDI2LTEyLTI0agwIAxIIL20vMDM5M2dyDAgCEggvbS8wN2RmaxooEgoyMDI2LTEyLTI2agwIAxIIL20vMDdkZmtyDAgCEggvbS8wY3YzdxooEgoyMDI3LTAxLTAxagwIAxIIL20vMGN2M3dyDAgCEggvbS8wN2RmaxooEgoyMDI3LTAxLTAzagwIAxIIL20vMDdkZmtyDAgCEggvbS8wMzkzZ0ACOANIAQ&hl=en&gl=hk&curr=USD"
+    },
+    {
+      "origin": "Tianjin",
+      "dest": "Seattle",
+      "hub": "Tokyo",
+      "hub_iata": "NRT",
+      "base_pp": 1028.0,
+      "stopover_pp": 350,
+      "delta_pp": -678.0,
+      "delta_pct": -66.0,
+      "family_total": 962,
+      "out_nights": 2,
+      "back_nights": 2,
+      "depart": "2026-12-21",
+      "return_base": "2026-12-27",
+      "return_extended": "2026-12-31",
+      "url": "https://www.google.com/travel/flights?tfs=CBsQAxooEgoyMDI2LTEyLTIxagwIAxIIL20vMGRmNHlyDAgCEggvbS8wN2RmaxooEgoyMDI2LTEyLTIzagwIAxIIL20vMDdkZmtyDAgCEggvbS8wZDlqchooEgoyMDI2LTEyLTI5agwIAxIIL20vMGQ5anJyDAgCEggvbS8wN2RmaxooEgoyMDI2LTEyLTMxagwIAxIIL20vMDdkZmtyDAgCEggvbS8wZGY0eUACOANIAQ&hl=en&gl=hk&curr=USD"
+    }
+  ]
+}
