@@ -1,0 +1,9 @@
+{
+  "scan_time": "2026-12-16T23:32:40.081442+08:00",
+  "slug": "20261216_2332",
+  "affordable_count": 0,
+  "bookable_count": 0,
+  "oneway_count": 18,
+  "trend_text": "Comparing 2026-12-16 vs 2026-12-16:\n  -1 route disappeared (above budget or gone):\n    GONE Xiamen → San Francisco  was $669.0/pp",
+  "trend_html": "<p style=\"color:#718096;font-size:12px;margin:0 0 8px\">vs 2026-12-16</p><div class=\"diff-section\"><h4>✕ Disappeared (1)</h4><table class=\"diff-table\"><thead><tr><th>Origin</th><th>Dest</th><th>Cabin</th><th>Price</th><th>Trend</th><th>Dates</th></tr></thead><tbody><tr class=\"gone-row\"><td>Xiamen</td><td>San Francisco</td><td>Economy</td><td><strong>$669.0</strong>/pp&nbsp;<span style=\"color:#718096\">($1840 fam)</span></td><td><span class=\"badge badge-rise\">GONE</span></td><td style=\"color:#718096;font-size:11px\">Jan 28 – Feb 4, 2027</td></tr></tbody></table></div>"
+}
