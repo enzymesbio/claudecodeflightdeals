@@ -1,0 +1,27 @@
+{
+  "scan_time": "2026-12-17T07:54:17.052743+08:00",
+  "budget_pp": 700,
+  "budget_family": 1925,
+  "total_fares": 1,
+  "scan_dates": [
+    "2027-03-16",
+    "2027-04-15",
+    "2027-05-15"
+  ],
+  "fares": [
+    {
+      "origin_city": "Xiamen",
+      "origin_code": "XMN",
+      "destination": "San Francisco",
+      "cabin": "Economy",
+      "cabin_num": 1,
+      "price_usd": 668,
+      "family_price": 1837,
+      "dates": "Jan 28 – Feb 4, 2027",
+      "stops": 2,
+      "duration": "18 hr 55 min",
+      "scan_date": "2027-05-15",
+      "type": "oneway"
+    }
+  ]
+}

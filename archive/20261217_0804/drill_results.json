@@ -1,0 +1,37 @@
+{
+  "drill_time": "2026-12-17T08:04:17.383203+08:00",
+  "total_drilled": 1,
+  "duration_variants_tested": [
+    7,
+    10,
+    14,
+    21,
+    28
+  ],
+  "stopover_min_nights": 3,
+  "results": [
+    {
+      "origin": "Xiamen",
+      "dest": "San Francisco",
+      "depart": "2026-01-28",
+      "oneway_price": 668,
+      "airline": "",
+      "stops": 2,
+      "duration_results": {
+        "7d": 269,
+        "21d": 269
+      },
+      "valid_duration_min": 7,
+      "valid_duration_max": 21,
+      "open_jaw_price": null,
+      "open_jaw_url": null,
+      "open_jaw_hangzhou_price": null,
+      "open_jaw_hangzhou_url": null,
+      "stopover": {},
+      "stopover_return": null,
+      "feeder": {},
+      "actual_stopover_city": "Hong Kong"
+    }
+  ],
+  "stopover_stays": []
+}
