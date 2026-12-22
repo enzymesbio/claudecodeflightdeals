@@ -1,0 +1,101 @@
+{
+  "drill_time": "2026-12-22T08:00:56.362976+08:00",
+  "total_drilled": 4,
+  "duration_variants_tested": [
+    7,
+    10,
+    14,
+    21,
+    28
+  ],
+  "stopover_min_nights": 3,
+  "results": [
+    {
+      "origin": "Hong Kong",
+      "dest": "Los Angeles",
+      "depart": "2026-01-21",
+      "oneway_price": 581,
+      "airline": "",
+      "stops": 0,
+      "duration_results": {},
+      "valid_duration_min": null,
+      "valid_duration_max": null,
+      "open_jaw_price": 269,
+      "open_jaw_url": "https://www.google.com/travel/flights?tfs=CBsQAhoqEgoyMDI2LTAxLTIxagwIAxIIL20vMDNoNjRyDggCEgovbS8wMzBxYjN0GioSCjIwMjYtMDItMDRqDggCEgovbS8wMzBxYjN0cgwIAxIIL20vMDZ3amY&hl=en&gl=hk&curr=USD",
+      "open_jaw_hangzhou_price": null,
+      "open_jaw_hangzhou_url": null,
+      "stopover": {},
+      "stopover_return": null,
+      "feeder": {
+        "Shanghai": 269
+      },
+      "actual_stopover_city": null
+    },
+    {
+      "origin": "Hong Kong",
+      "dest": "San Francisco",
+      "depart": "2026-01-21",
+      "oneway_price": 581,
+      "airline": "",
+      "stops": 1,
+      "duration_results": {
+        "7d": 269,
+        "14d": 269
+      },
+      "valid_duration_min": 7,
+      "valid_duration_max": 14,
+      "open_jaw_price": null,
+      "open_jaw_url": null,
+      "open_jaw_hangzhou_price": null,
+      "open_jaw_hangzhou_url": null,
+      "stopover": {},
+      "stopover_return": null,
+      "feeder": {},
+      "actual_stopover_city": null
+    },
+    {
+      "origin": "Hong Kong",
+      "dest": "Seattle",
+      "depart": "2026-01-21",
+      "oneway_price": 586,
+      "airline": "",
+      "stops": 1,
+      "duration_results": {
+        "7d": 269,
+        "10d": 269
+      },
+      "valid_duration_min": 7,
+      "valid_duration_max": 10,
+      "open_jaw_price": null,
+      "open_jaw_url": null,
+      "open_jaw_hangzhou_price": null,
+      "open_jaw_hangzhou_url": null,
+      "stopover": {},
+      "stopover_return": null,
+      "feeder": {},
+      "actual_stopover_city": "Hong Kong"
+    },
+    {
+      "origin": "Hong Kong",
+      "dest": "Denver",
+      "depart": "2026-01-14",
+      "oneway_price": 586,
+      "airline": "",
+      "stops": 1,
+      "duration_results": {
+        "14d": 269
+      },
+      "valid_duration_min": 14,
+      "valid_duration_max": 14,
+      "open_jaw_price": null,
+      "open_jaw_url": null,
+      "open_jaw_hangzhou_price": null,
+      "open_jaw_hangzhou_url": null,
+      "stopover": {},
+      "stopover_return": null,
+      "feeder": {},
+      "actual_stopover_city": null
+    }
+  ],
+  "stopover_stays": []
+}
