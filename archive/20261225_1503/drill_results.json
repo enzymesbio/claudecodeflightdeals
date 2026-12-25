@@ -1,0 +1,49 @@
+{
+  "drill_time": "2026-12-25T15:03:40.023636+08:00",
+  "total_drilled": 0,
+  "duration_variants_tested": [
+    7,
+    10,
+    14,
+    21,
+    28
+  ],
+  "stopover_min_nights": 3,
+  "results": [],
+  "stopover_stays": [
+    {
+      "origin": "Tianjin",
+      "dest": "Washington, D.C.",
+      "hub": "Tokyo",
+      "hub_iata": "NRT",
+      "base_pp": 966.0,
+      "stopover_pp": 261,
+      "delta_pp": -705.0,
+      "delta_pct": -73.0,
+      "family_total": 718,
+      "out_nights": 2,
+      "back_nights": 2,
+      "depart": "2026-12-25",
+      "return_base": "2026-12-31",
+      "return_extended": "2027-01-04",
+      "url": "https://www.google.com/travel/flights?tfs=CBsQAxooEgoyMDI2LTEyLTI1agwIAxIIL20vMGRmNHlyDAgCEggvbS8wN2RmaxopEgoyMDI2LTEyLTI3agwIAxIIL20vMDdkZmtyDQgCEgkvbS8wOWM3dzAaKRIKMjAyNy0wMS0wMmoNCAMSCS9tLzA5Yzd3MHIMCAISCC9tLzA3ZGZrGigSCjIwMjctMDEtMDRqDAgDEggvbS8wN2Rma3IMCAISCC9tLzBkZjR5QAI4A0gB&hl=en&gl=hk&curr=USD"
+    },
+    {
+      "origin": "Beijing",
+      "dest": "Santa Barbara",
+      "hub": "Tokyo",
+      "hub_iata": "NRT",
+      "base_pp": 918.0,
+      "stopover_pp": 261,
+      "delta_pp": -657.0,
+      "delta_pct": -71.6,
+      "family_total": 718,
+      "out_nights": 3,
+      "back_nights": 2,
+      "depart": "2026-12-25",
+      "return_base": "2026-12-31",
+      "return_extended": "2027-01-05",
+      "url": "https://www.google.com/travel/flights?tfs=CBsQAxooEgoyMDI2LTEyLTI1agwIAxIIL20vMDE5MTRyDAgCEggvbS8wN2RmaxopEgoyMDI2LTEyLTI4agwIAxIIL20vMDdkZmtyDQgCEgkvbS8wOWM3dzAaKRIKMjAyNy0wMS0wM2oNCAMSCS9tLzA5Yzd3MHIMCAISCC9tLzA3ZGZrGigSCjIwMjctMDEtMDVqDAgDEggvbS8wN2Rma3IMCAISCC9tLzAxOTE0QAI4A0gB&hl=en&gl=hk&curr=USD"
+    }
+  ]
+}
