@@ -1,0 +1,66 @@
+{
+  "drill_time": "2026-12-25T08:04:11.301865+08:00",
+  "total_drilled": 0,
+  "duration_variants_tested": [
+    7,
+    10,
+    14,
+    21,
+    28
+  ],
+  "stopover_min_nights": 3,
+  "results": [],
+  "stopover_stays": [
+    {
+      "origin": "Shenzhen",
+      "dest": "Salt Lake City",
+      "hub": "Seoul",
+      "hub_iata": "ICN",
+      "base_pp": 3253.0,
+      "stopover_pp": 257,
+      "delta_pp": -2996.0,
+      "delta_pct": -92.1,
+      "family_total": 707,
+      "out_nights": 2,
+      "back_nights": 2,
+      "depart": "2026-12-25",
+      "return_base": "2026-12-31",
+      "return_extended": "2027-01-04",
+      "url": "https://www.google.com/travel/flights?tfs=CBsQAxooEgoyMDI2LTEyLTI1agwIAxIIL20vMGxibXZyDAgCEggvbS8waHNxZhooEgoyMDI2LTEyLTI3agwIAxIIL20vMGhzcWZyDAgCEggvbS8wZjJyNhooEgoyMDI3LTAxLTAyagwIAxIIL20vMGYycjZyDAgCEggvbS8waHNxZhooEgoyMDI3LTAxLTA0agwIAxIIL20vMGhzcWZyDAgCEggvbS8wbGJtdkACOANIAQ&hl=en&gl=hk&curr=USD"
+    },
+    {
+      "origin": "Shenzhen",
+      "dest": "Atlanta",
+      "hub": "Seoul",
+      "hub_iata": "ICN",
+      "base_pp": 1820.0,
+      "stopover_pp": 257,
+      "delta_pp": -1563.0,
+      "delta_pct": -85.9,
+      "family_total": 707,
+      "out_nights": 3,
+      "back_nights": 2,
+      "depart": "2026-12-25",
+      "return_base": "2026-12-31",
+      "return_extended": "2027-01-05",
+      "url": "https://www.google.com/travel/flights?tfs=CBsQAxooEgoyMDI2LTEyLTI1agwIAxIIL20vMGxibXZyDAgCEggvbS8waHNxZhooEgoyMDI2LTEyLTI4agwIAxIIL20vMGhzcWZyDAgCEggvbS8wMTN5cRooEgoyMDI3LTAxLTAzagwIAxIIL20vMDEzeXFyDAgCEggvbS8waHNxZhooEgoyMDI3LTAxLTA1agwIAxIIL20vMGhzcWZyDAgCEggvbS8wbGJtdkACOANIAQ&hl=en&gl=hk&curr=USD"
+    },
+    {
+      "origin": "Shenzhen",
+      "dest": "Dallas",
+      "hub": "Tokyo",
+      "hub_iata": "NRT",
+      "base_pp": 1492.0,
+      "stopover_pp": 257,
+      "delta_pp": -1235.0,
+      "delta_pct": -82.8,
+      "family_total": 707,
+      "out_nights": 2,
+      "back_nights": 2,
+      "depart": "2026-12-25",
+      "return_base": "2026-12-31",
+      "return_extended": "2027-01-04",
+      "url": "https://www.google.com/travel/flights?tfs=CBsQAxooEgoyMDI2LTEyLTI1agwIAxIIL20vMGxibXZyDAgCEggvbS8wN2RmaxooEgoyMDI2LTEyLTI3agwIAxIIL20vMDdkZmtyDAgCEggvbS8wZjJycRooEgoyMDI3LTAxLTAyagwIAxIIL20vMGYycnFyDAgCEggvbS8wN2RmaxooEgoyMDI3LTAxLTA0agwIAxIIL20vMDdkZmtyDAgCEggvbS8wbGJtdkACOANIAQ&hl=en&gl=hk&curr=USD"
+    }
+  ]
+}
