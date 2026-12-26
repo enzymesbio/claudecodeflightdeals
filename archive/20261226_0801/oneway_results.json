@@ -1,0 +1,83 @@
+{
+  "scan_time": "2026-12-26T07:54:48.062442+08:00",
+  "budget_pp": 700,
+  "budget_family": 1925,
+  "total_fares": 5,
+  "scan_dates": [
+    "2027-03-25",
+    "2027-04-24",
+    "2027-05-24"
+  ],
+  "fares": [
+    {
+      "origin_city": "Hong Kong",
+      "origin_code": "HKG",
+      "destination": "Los Angeles",
+      "cabin": "Economy",
+      "cabin_num": 1,
+      "price_usd": 580,
+      "family_price": 1595,
+      "dates": "Jan 21 – 27, 2027",
+      "stops": 0,
+      "duration": "12 hr 40 min",
+      "scan_date": "2027-04-24",
+      "type": "oneway"
+    },
+    {
+      "origin_city": "Hong Kong",
+      "origin_code": "HKG",
+      "destination": "San Francisco",
+      "cabin": "Economy",
+      "cabin_num": 1,
+      "price_usd": 580,
+      "family_price": 1595,
+      "dates": "Jan 21 – 27, 2027",
+      "stops": 1,
+      "duration": "12 hr 25 min",
+      "scan_date": "2027-04-24",
+      "type": "oneway"
+    },
+    {
+      "origin_city": "Hong Kong",
+      "origin_code": "HKG",
+      "destination": "Seattle",
+      "cabin": "Economy",
+      "cabin_num": 1,
+      "price_usd": 586,
+      "family_price": 1612,
+      "dates": "Jan 21 – 27, 2027",
+      "stops": 1,
+      "duration": "16 hr 45 min",
+      "scan_date": "2027-04-24",
+      "type": "oneway"
+    },
+    {
+      "origin_city": "Hong Kong",
+      "origin_code": "HKG",
+      "destination": "Denver",
+      "cabin": "Economy",
+      "cabin_num": 1,
+      "price_usd": 586,
+      "family_price": 1612,
+      "dates": "Jan 14 – 20, 2027",
+      "stops": 1,
+      "duration": "17 hr 41 min",
+      "scan_date": "2027-04-24",
+      "type": "oneway"
+    },
+    {
+      "origin_city": "Shenzhen",
+      "origin_code": "SZX",
+      "destination": "San Francisco",
+      "cabin": "Economy",
+      "cabin_num": 1,
+      "price_usd": 679,
+      "family_price": 1867,
+      "dates": "Feb 8 – 15, 2027",
+      "stops": 1,
+      "duration": "16 hr 40 min",
+      "scan_date": "2027-05-24",
+      "type": "oneway"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "drill_time": "2026-12-26T08:01:29.128923+08:00",
+  "total_drilled": 5,
+  "duration_variants_tested": [
+    7,
+    10,
+    14,
+    21,
+    28
+  ],
+  "stopover_min_nights": 3,
+  "results": [
+    {
+      "origin": "Hong Kong",
+      "dest": "Los Angeles",
+      "depart": "2026-01-21",
+      "oneway_price": 580,
+      "airline": "",
+      "stops": 0,
+      "duration_results": {
+        "10d": 269,
+        "28d": 269
+      },
+      "valid_duration_min": 10,
+      "valid_duration_max": 28,
+      "open_jaw_price": null,
+      "open_jaw_url": null,
+      "open_jaw_hangzhou_price": null,
+      "open_jaw_hangzhou_url": null,
+      "stopover": {},
+      "stopover_return": null,
+      "feeder": {},
+      "actual_stopover_city": null
+    },
+    {
+      "origin": "Hong Kong",
+      "dest": "San Francisco",
+      "depart": "2026-01-21",
+      "oneway_price": 580,
+      "airline": "",
+      "stops": 1,
+      "duration_results": {
+        "10d": 269
+      },
+      "valid_duration_min": 10,
+      "valid_duration_max": 10,
+      "open_jaw_price": null,
+      "open_jaw_url": null,
+      "open_jaw_hangzhou_price": null,
+      "open_jaw_hangzhou_url": null,
+      "stopover": {},
+      "stopover_return": null,
+      "feeder": {},
+      "actual_stopover_city": null
+    },
+    {
+      "origin": "Hong Kong",
+      "dest": "Seattle",
+      "depart": "2026-01-21",
+      "oneway_price": 586,
+      "airline": "",
+      "stops": 1,
+      "duration_results": {},
+      "valid_duration_min": null,
+      "valid_duration_max": null,
+      "open_jaw_price": null,
+      "open_jaw_url": null,
+      "open_jaw_hangzhou_price": null,
+      "open_jaw_hangzhou_url": null,
+      "stopover": {},
+      "stopover_return": null,
+      "feeder": {},
+      "actual_stopover_city": null
+    },
+    {
+      "origin": "Hong Kong",
+      "dest": "Denver",
+      "depart": "2026-01-14",
+      "oneway_price": 586,
+      "airline": "",
+      "stops": 1,
+      "duration_results": {},
+      "valid_duration_min": null,
+      "valid_duration_max": null,
+      "open_jaw_price": null,
+      "open_jaw_url": null,
+      "open_jaw_hangzhou_price": null,
+      "open_jaw_hangzhou_url": null,
+      "stopover": {},
+      "stopover_return": null,
+      "feeder": {},
+      "actual_stopover_city": "Hong Kong"
+    },
+    {
+      "origin": "Shenzhen",
+      "dest": "San Francisco",
+      "depart": "2026-02-08",
+      "oneway_price": 679,
+      "airline": "",
+      "stops": 1,
+      "duration_results": {
+        "28d": 269
+      },
+      "valid_duration_min": 28,
+      "valid_duration_max": 28,
+      "open_jaw_price": null,
+      "open_jaw_url": null,
+      "open_jaw_hangzhou_price": null,
+      "open_jaw_hangzhou_url": null,
+      "stopover": {},
+      "stopover_return": null,
+      "feeder": {},
+      "actual_stopover_city": "Hong Kong"
+    }
+  ],
+  "stopover_stays": []
+}
