@@ -1,0 +1,41 @@
+{
+  "scan_time": "2026-12-29T14:52:09.452665+08:00",
+  "budget_pp": 700,
+  "budget_family": 1925,
+  "total_fares": 2,
+  "scan_dates": [
+    "2027-03-29",
+    "2027-04-28",
+    "2027-05-28"
+  ],
+  "fares": [
+    {
+      "origin_city": "Xiamen",
+      "origin_code": "XMN",
+      "destination": "San Francisco",
+      "cabin": "Economy",
+      "cabin_num": 1,
+      "price_usd": 658,
+      "family_price": 1810,
+      "dates": "Feb 1 – 8, 2027",
+      "stops": 2,
+      "duration": "21 hr 10 min",
+      "scan_date": "2027-05-28",
+      "type": "oneway"
+    },
+    {
+      "origin_city": "Qingdao",
+      "origin_code": "TAO",
+      "destination": "San Francisco",
+      "cabin": "Economy",
+      "cabin_num": 1,
+      "price_usd": 672,
+      "family_price": 1848,
+      "dates": "Feb 1 – 8, 2027",
+      "stops": 1,
+      "duration": "24 hr 55 min",
+      "scan_date": "2027-05-28",
+      "type": "oneway"
+    }
+  ]
+}
